@@ -12,7 +12,8 @@ concurrency:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    # Pinned because actions/setup-python has no Python 3.9 build for Ubuntu 26.04 (ubuntu-latest).
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:
@@ -86,7 +87,8 @@ jobs:
 
   # Tests that postgres async fixture functions without psycopg2 installed.
   test-asyncpg:
-    runs-on: ubuntu-latest
+    # Pinned because actions/setup-python has no Python 3.9 build for Ubuntu 26.04 (ubuntu-latest).
+    runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
       matrix:

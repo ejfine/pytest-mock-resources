@@ -66,7 +66,7 @@ jobs:
       - run: uv run make test-base
 
       - name: Install dependencies
-        run: uv sync --extra postgres --extra postgres-async --extra redshift --extra mongo --extra redis --extra mysql --extra moto
+        run: uv sync --extra postgres --extra postgres-async --extra redshift --extra mongo --extra redis --extra mysql --extra mssql --extra moto
 
       - run: uv run make test
 
